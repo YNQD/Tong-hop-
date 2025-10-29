@@ -1,0 +1,696 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "bảo khanh tổng hợp",
+         Animation = "Youtube: bảo khanh "
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "http://www.roblox.com/asset/?id=82537500526529",
+       Size = {50, 50},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Script Farm"})
+     local Tab2o = MakeTab({Name = "Script tab banana"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Redz Hub",
+    Callback = function()
+	  local Settings = {
+  JoinTeam = "Pirates"; -- Pirates/Marines
+  Translator = true; -- true/false
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/realredz/BloxFruits/refs/heads/main/Source.lua"))(Settings)
+  end
+  })
+    AddButton(tab1o, {
+     Name = "master hub"
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/KiddoHiru/BloxFruits/main/MasterHub.lua"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "min hub"
+    Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Min/refs/heads/main/MinXt2Eng"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "fix lag hub"
+    Callback = function()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/TurboLite/Script/main/FixLag.lua"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "w-azure hub"
+    Callback = function()
+    loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/85e904ae1ff30824c1aa007fc7324f8f.lua"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "nat hub"
+    Callback = function()
+     loadstring(game:HttpGet("https://get.nathub.xyz/loader"))()
+end
+})
+    AddButton(tab1o, {
+     Name =hoho hub"
+    Callback = function()
+     loadstring(game:HttpGet('https://raw.githubusercontent.com/acsu123/HOHO_H/main/Loading_UI'))()
+end
+})
+    AddButton(tab1o, {
+     Name = "speed hub"
+    Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+end
+})
+    AddButton(tab1o, {
+     Name = "volcano v3 hub"
+    Callback = function()
+     loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/indexeduu/BF-NewVer/refs/heads/main/V3New.lua"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "tsoul hub"
+    Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/Tsuo7/TsuoHub/main/Tsuoscripts"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "night mystic hub"
+    Callback = function()
+     https://raw.githubusercontent.com/NightMysticzzwx/Nightzzwx/refs/heads/main/Scripts/Script.lua
+end
+})
+    AddButton(tab1o, {
+     Name = "blue X hub"
+    Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+end
+})
+    AddButton(tab1o, {
+     Name = "no lag hub"
+    Callback = function()
+     loadstring(game:HttpGet("https://raw.githubusercontent.com/NoLag-id/No-Lag-HUB/refs/heads/main/Loader/Main.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunbf"
+    Callback = function()
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+    getgenv().SettingFarm ={
+        ["Hide UI"] = false,
+        ["Reset Teleport"] = {
+            ["Enabled"] = false,
+            ["Delay Reset"] = 3,
+            ["Item Dont Reset"] = {
+                ["Fruit"] = {
+                    ["Enabled"] = true,
+                    ["All Fruit"] = true, 
+                    ["Select Fruit"] = {
+                        ["Enabled"] = false,
+                        ["Fruit"] = {},
+                    },
+                },
+            },
+        },
+        ["White Screen"] = false,
+        ["Lock Fps"] = {
+            ["Enabled"] = false,
+            ["FPS"] = 20,
+        },
+        ["Get Items"] = {
+            ["Saber"] = true,
+            ["Godhuman"] =  true,
+            ["Skull Guitar"] = true,
+            ["Mirror Fractal"] = true,
+            ["Cursed Dual Katana"] = true,
+            ["Upgrade Race V2-V3"] = true,
+            ["Auto Pull Lever"] = true,
+            ["Shark Anchor"] = true, --- if have cdk,sg,godhuman
+        },
+        ["Get Rare Items"] = {
+            ["Rengoku"] = false,
+            ["Dragon Trident"] = false, 
+            ["Pole (1st Form)"] = false,
+            ["Gravity Blade"]  = false,
+        },
+        ["Farm Fragments"] = {
+            ["Enabled"]  = false,
+            ["Fragment"] = 50000,
+        },
+        ["Auto Chat"] = {
+            ["Enabled"] = false,
+            ["Text"] = "",
+        },
+        ["Auto Summon Rip Indra"] = true, --- auto buy haki and craft haki legendary 
+        ["Select Hop"] = { -- 70% will have it
+            ["Hop Server If Have Player Near"] = false, 
+            ["Hop Find Rip Indra Get Valkyrie Helm or Get Tushita"] = true, 
+            ["Hop Find Dough King Get Mirror Fractal"] = false,
+            ["Hop Find Raids Castle [CDK]"] = true,
+            ["Hop Find Cake Queen [CDK]"] = true,
+            ["Hop Find Soul Reaper [CDK]"] = true,
+            ["Hop Find Darkbeard [SG]"] = true,
+            ["Hop Find Mirage [ Pull Lever ]"] = false,
+        },
+        ["Farm Mastery"] = {
+            ["Melee"] = false,
+            ["Sword"] = false,
+        },
+        ["Buy Haki"] = {
+            ["Enhancement"] = false,
+            ["Skyjump"] = true,
+            ["Flash Step"] = true,
+            ["Observation"] = true,
+        },
+        ["Sniper Fruit Shop"] = {
+            ["Enabled"] = true, -- Auto Buy Fruit in Shop Mirage and Normal
+            ["Fruit"] = {"Leopard-Leopard","Kitsune-Kitsune","Dragon-Dragon","Yeti-Yeti","Gas-Gas"},
+        },
+        ["Lock Fruit"] = {},
+        ["Webhook"] = {
+            ["Enabled"] = false,
+            ["WebhookUrl"] = "",
+        }
+    }
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaCat-kaitunBF.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = " banana hub"
+    Callback = function()
+    repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
+getgenv().Key = "41849231fdbe8e89fafc30f2" 
+               loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaHub.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunad hub"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+getgenv().TargetUnitRoll = {
+    "Admiral Of Lava"
+}
+getgenv().SelectMethodRoll = {
+    ["Standard"] = true,
+    ["Special"] = false,
+}
+getgenv().SellUnitShiny = {
+    ["Rare"]  = false,
+    ["Epic"] = false,
+    ["Legendary"] = false,
+}
+getgenv().notRollUnitTarget = false
+getgenv().RollWish = {
+    ["Enabled"] = false,
+    ["Select Wish"] = {
+        ["Wish"] = true,
+        ["Divine Wish"] = false,
+    }
+}
+getgenv().UseSavePosition = {
+    ["Enabled"] = false,
+    ["File Name"] = ""
+}
+getgenv().GemRollUnit = 2500 --if select method roll special it will is Ancient Relic
+getgenv().Speed = {
+    ["Speed"] = 1,
+    ["Wave Active Speed"] = 1,
+}
+getgenv().AutoUseMiniLuck = false
+getgenv()["Black Screen"] = false
+getgenv()["Auto Leave Infinite"] = {
+    ["Auto Leave"] = false,
+    ["Method"] = {
+        ["Sell"] = true,
+        ["Leave"] = false,
+    },
+    ["Wave"] = 31
+}
+getgenv().Auto_Equip = {
+    ["Equip Best"] = true,
+    ["Custom Equip"] = {
+        ["Enabled"] = false,
+        ["Units"] = {
+            "Chief Of Lava",
+        },
+    },
+}
+getgenv().SelectMap = {
+    ["Enabled"] = false,
+    ["Name Map"] = ""
+}
+getgenv().Portal = {
+    ["Enabled"] = false, 
+    ["Name Portal"] = "Demon Portal", -- support only 4 portal lunar and Demon and Ancient Dragon and Cursed Kingdom and Golden Knight
+    ["Auto Get Portal"] = false, ---- support only portal Ancient Dragon and Cursed Kingdom and Golden Knight
+    ["Rarity Portal"] = {
+        ["Rare"] = true,
+        ["Epic"] = true,
+        ["Legendary"] = false,
+        ["Mythical"] = false,
+        ["Secret"] = false,
+    },
+    ["Unit"] = {
+        ["Use All Unit"] = true,
+        ["Custom Unit"] = {
+            "Admiral Of Lava",
+        }
+    },
+}
+getgenv().Webhook =  {
+    ["Webhook"] = false,
+    ["Url"] = "",
+    ["Roll Unit"] = true,
+    ["Story/Infinite"] = true,
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaCat-KaitunAD.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunkl"
+    Callback = function()
+     local start = tick()
+repeat task.wait() until game.Players.LocalPlayer and game.Players.LocalPlayer:FindFirstChild("DataLoaded") and game.Players.LocalPlayer:FindFirstChild("DataLoaded").Value
+
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+
+if not _G.Config then
+    local k = {
+        Enabled = false, --> true: enable or false: disable the script
+        Events = {
+            SwordChanged = nil,
+            FightingStyleChanged = nil,
+            EnemiesAdded = nil,
+            EnemiesRemoved = nil,
+            FlingPrevent = nil,
+            WindowFocusReleased = nil,
+            WindowFocused = nil,
+            RaceChanged = nil,
+            TimeElapsed = nil,
+            LogService = nil,
+        }, --> Necessary for script, do not adjust!
+
+        Loops = {
+            BringMob = false,
+            Attack = false,
+            UseSkills = false,
+            M1s = false,
+            AttackLoop = false,
+        },  --> Necessary for script, do not adjust!
+
+        Allowed_Actions = {
+            FarmingLevel = false, --> Auto farming level
+            CollectChests = true, --> Collect all chests!
+            TierFruits = {"Uncommon", "Common", "Rare", "Epic", "Legendary"},
+            StoreFruits = true, --> Auto store devil fruit!
+            BossesAim = { "Expert Swordman [Lv. 3000]", "King Samurai [Lv. 3500]", "Dragon [Lv. 5000]",
+            "Ms. Mother [Lv. 7500]", "Ghost Ship", "SeaKing", "HydraSeaKing" }, --> Focus on these bosses!
+            SpecificItemsToGet = {"DarkLeg", "Cyborg", "Buso", "Ken", "WaterStyle", "DragonClaw", "Electro"}, --> Get specific items!
+
+            M1 = true, --> Auto M1 attack!
+            Skills = {
+                Enabled = true,
+                List = {FS = true, SW = true, DF = true},
+                DFList = { Z = true, X = true, C = true, V = true }
+            },
+
+            Stats = {
+                Melee = { Name = "Melee", Enabled = true }, --> Enable to upgrade!
+                Sword = { Name = "sword", Enabled = true },
+                Defense = { Name = "Defense", Enabled = true },
+                Fruit = { Name = "DF", Enabled = false }
+            }, --> Upgrade order: Melee --> Sword --> Defense --> Fruit
+
+            FindSeaMonster = true, --> Auto find sea monsters!
+
+            Sea2Unlock = false, --> Auto unlock Sea 2!
+            Sea3Unlock = false, --> Auto unlock Sea 3!
+
+            Aimlock = false,
+            MouseLock = false,
+
+            Protect = false,
+
+            Webhook = {
+                Enabled = false,
+                Level = 10,
+                Logs = {PlayerStatus = true, Bosses = true, Console = true},
+                URL = ""--"https://discord.com/api/webhooks/id/token",
+            },
+        },
+
+        OnlyFarm = { ["Dragon [Lv. 5000]"] = { Enabled = false, At = 5000, Keep = 100 } }, --> Focus on Dragon [Lv. 5000]!, Keep 100 orbs then spawn
+
+        Farm = CFrame.Angles(math.pi / -2, 0, 0) * CFrame.new(0, 0, 7), --> Efficient farming!
+
+        -- Optimize farming
+        Options_Disable = {
+            Textures = true,
+            VisualEffects = true,
+            Parts = true,
+            Particles = true,
+            Sky = true,
+            FullBright = false
+        },
+
+        Performance = {
+            SetFPS = 20, --> Useful for low cpu usage, while using in long time!
+            WhiteScreen = false, --> Not recommended to use
+        }
+    }
+    _G.Config = k
+end
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaCat-KaitunKL.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunpvp"
+    Callback = function()
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BloxFruitPVP.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunav"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+getgenv().SettingFarm = {
+    ["Roll Unit"] = {
+        ["Enabled"] = true,
+        ["Gems roll unit"] = 1000,
+        ["Unit"] = {
+            "Kinaru",
+            "Roku (Dark)",
+        }
+    },
+    ["Equip Unit"] = {
+        ["Enabled"] = true,
+        ["Equip Best"] = {
+            ["Enabled"] = true,
+            ["Method"] = {
+                ["DPS"] = true,
+                ["Rarity"] = false,
+            },
+        },
+        ["Custom Unit"] = { -- if use custom unit , please false equip best
+            "Luffo",
+            "Kinaru",
+            "Roku (Dark)",
+        }
+    },
+    ["Feed Unit"] = { --- feed only seanzu bean
+        ["Enabled"] = false, 
+        ["Method"] = {
+            ["All Unit Equip"] = true,
+            ["Custom Unit"] = { --- Only Unit Equip
+                ["Enabled"] = false,
+                ["Units"] = {
+                    "Roku (Dark)",
+                },
+            },
+        },
+    },
+    ["Auto Claim Milestones"] = true,
+    ["Method Farm"] = { -- Only Map Planet Namak
+        ["Select Act"] = { --- will farm only act 2 if you haven't unlocked act then it will help you unlock
+            ["Enabled"] = true,
+            ["Act"] = "Act2",
+        },
+        ["Spam Only Act 1"] = false ,
+        ["if have unit roll will auto Next Act"] = true,
+
+    },
+    ["Place Unit"] = {
+        ["Method"] = {
+            ["Place default"] = true,
+            ["Place nearest spawn mob"] = false,
+        }
+    },
+    ["Black Screen"] = false,
+    ["Sell Infinite"] = {
+        ["Enabled"] = false,
+        ["Wave"] = 50,
+    },
+    ["Webhook"] = {
+        ["Enabled"] = false,
+        ["Url"] = "",
+        ["Webhook Stage Finished/Infinite"] = true,
+    },
+}
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunar"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+getgenv().SettingFarm = {
+    ["Roll Unit"] = {
+        ["Enabled"] = true,
+        ["Gems"] = 2000,
+        ["Name Units"] = {
+            "Itaha",
+        },
+        ["Auto Sell"] = {
+            ["Rare"] = true,
+            ["Epic"] = true,
+            ["Legendary"] = false,
+        },
+    },
+    ["Sell In Wave"] = {
+        ["Enabled"] = false,
+        ["Waves"] = 10,
+    },
+    ["Method Farm"] = {
+        ["Spam Only Act 1"] = false ,
+        ["if have unit roll will auto Next Act"] = true, -- next until unlock infinite
+    },
+    ["Black Screen"] = true,
+    ["Webhook"] = {
+        ["Enabled"] = false,
+        ["Url"] = "",
+        ["Webhook Stage Finished/Infinite"] = true,
+    },
+
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-KaitunAR.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunfishit"
+    Callback = function()
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/Kaitun-FishIt.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "findfruitdf"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+getgenv().Setting = {
+    ["Delay Hop"] = 5,
+    ["Webhook"] = {
+        ["url"] = "",
+        ["Webhook Target Fruit"] = true,
+        ["Webhook Store Fruit"] = {
+            ["Rarity"] = {
+                ["Mythical"] = true,
+                ["Legendary"] = true, 
+                ["Rare"] = false,
+                ["Uncommon"] = false,
+                ["Common"] = false,
+            },
+            ["Enabled"] = true, 
+        },
+        ["Webhook When Attack Factory"] = true,
+        ["Webhook When Attack Raid Castle"] = true,
+        ["Ping Discord"] = {
+            ["Enabled"] = false, 
+            ["Id Discord/Everyone"] = ""
+        },
+        ["Enabled"] = false,
+    },
+    ["Auto Random Fruit"] = true,
+    ["Use Portal Teleport"] = false,
+    ["Attacking"] = {
+        ["Weapon"] = "Melee", -- Sword,Melee,Blox Fruit
+        ["Raid Castle"] = true,
+        ["Factory"] = true,
+    }
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/HopFruit.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunleviathan"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-KaitunLevi.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunv4.1"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-KaitunV4"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunv4.2"
+    Callback = function()
+getgenv().ConfigV4 = {
+    ["Account Up Gear"] = {
+      "",
+    },
+    ["Account Help"] = {
+      "",
+
+    },
+    ["Method Kick"] = {
+        ["End Moon"] = false,
+    },
+    ["Auto Join"] = false,
+    ["Auto Change Race"] = {
+        ["Enabled"] = false,
+        ["Race"] = {""} --- Human,Skypiea,Fishman,Mink
+    }
+}
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/NewV4Config.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "onlyboss"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/OnlyBoss.lua"))()
+end
+})
+    AddButton(tab2o, {
+     Name = "kaitunsab"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+getgenv().Config = {
+    ["Private Server"] = false, -- it will auto lock base if false
+    ["Buy Lucky Block"] = {
+        "Admin Lucky Block",
+        "Secret Lucky Block",
+        "Taco Lucky Block",
+        "Los Lucky Block",
+    },
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/Kaitun-Sab.lua"))()
+    AddButton(tab2o, {
+     Name = "default bounty"
+    Callback = function()
+     repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+getgenv().Key = "41849231fdbe8e89fafc30f2"
+    getgenv().Setting = {
+        ["Team"] = "Pirate",
+        ["Method Click"] = {["Click Gun"] = false ,["Click Melee"] = true,["Click Sword"] = false,["Click Fruit"] = false, ["LowHealth"] = 5000, ["Delay Click"] = 0.3},
+        ["Race V4"] = {["Enable"] = true},
+        ["Webhook"] = {["Enabled"] = false,["Url Webhook"] = ""},
+        ["Misc"] = {["AutoBuyRandomandStoreFruit"] = true,["AutoBuySurprise"] = true},
+        ["SafeZone"] = {["Enable"] = true,["LowHealth"] = 4500,["MaxHealth"] = 8000,["Teleport Y"] = 2000},
+        ["Method Use Skill"] = {["Use Random"] = true,["Use Number"] = false},
+        ["Use random skill if player target low health"] = { --- suport only method use skill Number
+            ["Enabled"] = true,
+            ["Low Health"] = 4000,
+        },
+        ["Use Portal Teleport"] = false,
+        ["Target Time"] = 20,
+        ["Aim Prediction"] = 0.5,
+        ["Select Region"] = {["Enabled"] = false,["Region"] = {["Singapore"] = true,["United States"] = false,["Netherlands"] = false,["Germany"] =false,["India"] = false,["Australia"] = false}},
+        ["Ignore Devil Fruit"] = {"Human-Human","Portal-Portal"}, 
+        ["Dodge Skill Player"] = true, --- Beta per 50% can dodge 
+        ["Spam Dash"] = false, ---- risk can banned 1 day
+        ["Equip Weapon"] = {
+            ["Enabled"] = false,
+            ["Melee"] = {
+                ["Enabled"] = false,
+                ["Name Weapon"] = "",
+            },
+            ["Sword"] = {
+                ["Enabled"] = false,
+                ["Name Weapon"] = "",
+            },
+            ["Gun"] = {
+                ["Enabled"] = false,
+                ["Name Weapon"] = "",
+            },
+        },
+        ["Weapons"] = {
+            ["Melee"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 2},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 3},
+                    ["C"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 5},
+                },
+            },
+            ["Blox Fruit"] = {
+                ["Enable"] = false,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 4},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 6},
+                    ["C"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 9},
+                    ["V"] = {["Enable"] = false,["HoldTime"] = 0.3,["Number"] = 0},
+                    ["F"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 8},
+                },
+            },
+            ["Gun"] = {
+                ["Enable"] = true,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 1},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.3,["Number"] = 7},
+                },
+            },
+            ["Sword"] = {
+                ["Enable"] = false,
+                ["Skills"] = {
+                    ["Z"] = {["Enable"] = true,["HoldTime"] = 1.5,["Number"] = 0},
+                    ["X"] = {["Enable"] = true,["HoldTime"] = 0.5,["Number"] = 0},
+                },
+            },
+        }
+    }
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiiyeuem/vthangsitink/refs/heads/main/BananaCat-BountyEz.lua"))()
+end
+})
